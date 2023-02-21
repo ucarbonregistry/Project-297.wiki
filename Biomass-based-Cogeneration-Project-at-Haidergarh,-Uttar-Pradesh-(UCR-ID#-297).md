@@ -5,6 +5,7 @@ surplus green electricity to the Indian grid; thereby reduce GHG emissions by di
 fuel dominated grid based electricity with biomass based renewable electricity. The commissioning
 date of the project was 01st November, 2003 but the crediting period considered for this UCR
 project is 01st January, 2013.
+_________
 Haidergarh Chini Mills is a unit of Balrampur Chini Mills Ltd., located in Barabanki district of
 Uttar Pradesh. Plant has installed one biomass based high pressure boiler of capacity 120 TPH.
 Steam header of the boiler is connected with one extraction cum condensate turbine of capacity
@@ -14,6 +15,7 @@ Plant has signed a PPA for 20.95 MW with state dis-com to supply surplus electri
 would primarily use bagasse along with other renewable biomass. Hence, the purpose of the project
 activity is to supply surplus electricity which is produced from renewable source to grid to enhance
 the percentage of renewable electricity in present grid mix.
+_____________
 In absence of the project activity, equivalent amount of electricity which are supplied by this
 project activity would have been supplied to the grid by fossil fuel based power plant connected to
 this grid. First i.e., 20.25 MW turbine was commissioned on 01/11/2003 and another 3 MW turbine
@@ -25,7 +27,8 @@ The project activity is expected to supply approximately 70895 MWh of renewable 
 grid each year. Hence, the project activity is expected to reduce the anthropogenic emission by
 63,805 t-CO2e/Yr.
 __________
-PRIOR HISTORY The project activity titled “BCML Haidergarh Bagasse Co-generation Project (India)” with Project ID 1069, was submitted to CDM for claiming carbon credits for a fixed crediting period (01 Nov 03 and 31 Oct 13) but it was later withdrawn before registration.
+## PRIOR HISTORY 
+The project activity titled “BCML Haidergarh Bagasse Co-generation Project (India)” with Project ID 1069, was submitted to CDM for claiming carbon credits for a fixed crediting period (01 Nov 03 and 31 Oct 13) but it was later withdrawn before registration.
 
 Hence, the project is not registered on any other GHG abatement mechanism and would not claim credits under any such mechanisms except UCR.
 
@@ -33,7 +36,7 @@ Therefore, project will not cause double accounting of carbon credits (i.e. COUs
 ______________________
 ![](https://www.ucarbonregistry.io/images/frontend/images/logo.png)
 ______________
-# UNIVERSAL CARBON REGISTRY (SINCE 11 JULY 2021) FIRST AND LARGEST VOLUNTARY CARBON REGISTRY IN INDIA
+## # UNIVERSAL CARBON REGISTRY (SINCE 11 JULY 2021) FIRST AND LARGEST VOLUNTARY CARBON REGISTRY IN INDIA
 UCR issues credits under the carbon incentive model as opposed to the carbon finance model in the voluntary carbon market.  The voluntary carbon market enables private investors, governments, non-governmental organizations, and businesses to voluntarily purchase carbon offsets to offset their emissions as opposed to European Carbon Permits (called European Union Allowances-EUAs). The largest category of buyers comprises private firms that purchase carbon offsets for resale or investment.  EUAs are not backed by green projects and are issued by the EU regulators each month via auction in the primary market.  Regulated EU companies are mandated to buy EUAs or else pay a fine to the regulator (Euro 100+the current cost of the permit (EUA) currently in the market. The EUA market is not open to investors or speculators). There is no mandatory obligations in the voluntary markets.
 The requirements set out by UCR are the same principles and methodologies under the UNFCCC Clean Development Mechanism Approved Methodologies and ISO 14064-2:2019.  
 _____________________
@@ -46,7 +49,7 @@ _____________
 ## Parameter/Voluntary Carbon Market Principles	Description
 * **REAL, MEASURABLE AND VERIFIED**	The UCR carbon credits (also called carbon offset units or CoUs), represent REAL reductions, avoidance or removals of greenhouse gas emissions (CO2 and CH4) that have taken place (ex-post) from green or carbon reduction projects in India, which are currently active and operational. Each CoU represents a tonne of carbon dioxide (CO2) (or equivalent) emissions reduced, avoided or removed from the atmosphere, from tangible activities that have actually been implemented. The reduction or removal is supported by evidence from credible monitoring and reporting and is verified by an independent third party GHG auditor.
 
-*** TRANSPARENCY AND TRACEABILITY** Each CoU can be tracked and traced within the UCR platform on its registry from issuance to retirement or when transferred or burnt and tokenized, allowing for a clear and transparent chain of custody.  All non confidential records are public and free to access.
+* **TRANSPARENCY AND TRACEABILITY** Each CoU can be tracked and traced within the UCR platform on its registry from issuance to retirement or when transferred or burnt and tokenized, allowing for a clear and transparent chain of custody.  All non confidential records are public and free to access.
 
 * **POSITIVE LIST ADDITIONALITY**	The UCR Standard allows for CoUs to be generated from a pre-approved positive list of green projects that improves upon the UNFCCC CDM positive list of pre-approved additional project types. Further, the UCR Standard has an ineligible list of project activities that prohibits clean coal or fossil fuel projects from entry into the platform or generate CoUs. All UCR projects are not mandated by the Indian government or state regulator and are voluntary climate actions by project owners and developers. All CoUs purchased allow for direct climate action.  All project activities under UCR meet the “Do No Net Harm to the Environment and Society Criteria” UCR guidance requirement.
 
