@@ -24,6 +24,12 @@ present grid mix which is dominated by the fossil fuel based power plant, by ren
 The project activity is expected to supply approximately 70895 MWh of renewable power to the
 grid each year. Hence, the project activity is expected to reduce the anthropogenic emission by
 63,805 t-CO2e/Yr.
+__________
+PRIOR HISTORY The project activity titled “BCML Haidergarh Bagasse Co-generation Project (India)” with Project ID 1069, was submitted to CDM for claiming carbon credits for a fixed crediting period (01 Nov 03 and 31 Oct 13) but it was later withdrawn before registration.
+
+Hence, the project is not registered on any other GHG abatement mechanism and would not claim credits under any such mechanisms except UCR.
+
+Therefore, project will not cause double accounting of carbon credits (i.e. COUs). For more details, refer to this link: https://cdm.unfccc.int/Projects/DB/SGS-UKL1175343929.72/view
 ______________________
 ![](https://www.ucarbonregistry.io/images/frontend/images/logo.png)
 ______________
@@ -39,11 +45,14 @@ UCR is the first registry in the world to launch the revolutionary “Burn & Tok
 _____________
 ## Parameter/Voluntary Carbon Market Principles	Description
 * **REAL, MEASURABLE AND VERIFIED**	The UCR carbon credits (also called carbon offset units or CoUs), represent REAL reductions, avoidance or removals of greenhouse gas emissions (CO2 and CH4) that have taken place (ex-post) from green or carbon reduction projects in India, which are currently active and operational. Each CoU represents a tonne of carbon dioxide (CO2) (or equivalent) emissions reduced, avoided or removed from the atmosphere, from tangible activities that have actually been implemented. The reduction or removal is supported by evidence from credible monitoring and reporting and is verified by an independent third party GHG auditor.
-*** TRANSPARENCY AND TRACEABILITY	**Each CoU can be tracked and traced within the UCR platform on its registry from issuance to retirement or when transferred or burnt and tokenized, allowing for a clear and transparent chain of custody.  All non confidential records are public and free to access.
-*** POSITIVE LIST ADDITIONALITY**	The UCR Standard allows for CoUs to be generated from a pre-approved positive list of green projects that improves upon the UNFCCC CDM positive list of pre-approved additional project types. Further, the UCR Standard has an ineligible list of project activities that prohibits clean coal or fossil fuel projects from entry into the platform or generate CoUs. All UCR projects are not mandated by the Indian government or state regulator and are voluntary climate actions by project owners and developers. All CoUs purchased allow for direct climate action.  All project activities under UCR meet the “Do No Net Harm to the Environment and Society Criteria” UCR guidance requirement.
 
-*** NOT DOUBLE COUNTED**
+*** *** TRANSPARENCY AND TRACEABILITY	****Each CoU can be tracked and traced within the UCR platform on its registry from issuance to retirement or when transferred or burnt and tokenized, allowing for a clear and transparent chain of custody.  All non confidential records are public and free to access.
+
+*** *** POSITIVE LIST ADDITIONALITY****	The UCR Standard allows for CoUs to be generated from a pre-approved positive list of green projects that improves upon the UNFCCC CDM positive list of pre-approved additional project types. Further, the UCR Standard has an ineligible list of project activities that prohibits clean coal or fossil fuel projects from entry into the platform or generate CoUs. All UCR projects are not mandated by the Indian government or state regulator and are voluntary climate actions by project owners and developers. All CoUs purchased allow for direct climate action.  All project activities under UCR meet the “Do No Net Harm to the Environment and Society Criteria” UCR guidance requirement.
+
+*** *** NOT DOUBLE COUNTED****
 	Only one entity (company or person) can have the legal custody of the CoUs and hence only one entity can retire/transfer or burn and tokenize the CoUs at any given time.  Ownership is determined by the physical custody of the CoUs held in the member account on the UCR (buyer or seller) platform.  Each CoU has a unique identifier as per the UCR nomenclature. Hence, there can be no double counting or double selling of the CoUs. All project developers or generators of CoUs provide an undertaking to the UCR, indicating that the CoUs will not be used for any Nationally Determined Contributions (NDCs) for India's climate mititgation international (mandated) obligations. The undertaking is also publicly available on the UCR project database-free to view and download. Using the Burn and Tokenize option, both the digital signature and implied avoidance or reduction tonne is also assumed to be taken “on chain” thus avoiding double counting issues for blockchain token developers who aim to unlock the underlying utility at a later date for their clients.
-*** AVOIDS LEAKAGE**	All UCR green projects reduce, avoid or remove GHG emissions within the boundary of the activity and do not increase emissions elsewhere.
+
+*** *** AVOIDS LEAKAGE****	All UCR green projects reduce, avoid or remove GHG emissions within the boundary of the activity and do not increase emissions elsewhere.
 
 ### Further information: www.ucarbonregistry.io
